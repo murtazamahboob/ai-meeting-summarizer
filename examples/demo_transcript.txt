@@ -1,0 +1,29 @@
+00:00:00 Ayesha: Welcome everyone, this is the Northwind launch sync for Tuesday the 1st of December.
+00:01:10 Ayesha: First up, pricing. We need to settle the launch price today because the checkout page goes live tomorrow.
+00:02:05 Sara: The checkout page is ready, and the $29 price fits cleanly on the small screens.
+00:03:20 Bilal: One important thing: the payment retry bug still fails one in twenty test checkouts, so we cannot launch until it is fixed.
+00:04:40 Ayesha: Agreed, the retry fix is a blocker for launch. Bilal will fix the payment retry bug by Friday.
+00:06:00 Omar: On pricing, the $29 monthly tier tested best with the beta group, better than $19 or $39.
+00:07:15 Ayesha: We decided to launch at $29 per month, with the annual plan at $290.
+00:08:30 Sara: Should we offer a refund policy for the annual plan?
+00:09:10 Ayesha: Good question, and still open. Let's park the refund policy until Thursday's review.
+00:10:00 Ayesha: Next topic, the launch date. Marketing needs ten days from the final build.
+00:11:20 Omar: The launch email and the blog post are both drafted, and the email goes out on launch morning.
+00:12:45 Ayesha: We've agreed that the launch date is the 15th of December.
+00:14:00 Bilal: The final build is ready on the 10th, so the 15th leaves five days for load testing.
+00:15:30 Ayesha: Bilal will load-test the checkout by Friday, and we will watch the error rate together.
+00:17:00 Ayesha: Moving on to the beta rollout. We need two hundred users, and the waitlist already has four hundred.
+00:18:20 Sara: The onboarding screens are almost done, just the final review screen left.
+00:19:40 Ayesha: Let's go with two hundred beta users, invited in two waves of one hundred.
+00:21:00 Sara: I will finish the onboarding screens by Wednesday.
+00:22:15 Omar: Do we localise for Spanish at launch, or keep it English only?
+00:23:30 Ayesha: Still open, and it affects the help centre too. Let's decide that on Thursday.
+00:24:45 Ayesha: Next up, marketing. Omar, what is the plan for launch week?
+00:26:00 Omar: The launch email goes to all four thousand subscribers on the morning of the 15th, and the blog post goes live the same day.
+00:27:20 Omar: I will draft the launch email by Thursday.
+00:28:40 Ayesha: I will book the launch review by Monday, so we can sign off the final build together.
+00:30:00 Sara: One more important point: the help centre needs the new pricing page linked before launch.
+00:31:15 Bilal: The checkout load test will cover two thousand concurrent users, which is double the expected peak.
+00:32:30 Ayesha: The key point is that the 15th of December is fixed, and everything else works backwards from it.
+00:34:00 Omar: Action: Omar to send the press list to Ayesha by tomorrow.
+00:35:20 Ayesha: Thanks everyone, that wraps it up. The next sync is Thursday at the same time.
