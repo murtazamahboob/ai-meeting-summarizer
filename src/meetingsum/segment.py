@@ -46,7 +46,7 @@ class Segment:
 
 
 def _title_from(text: str) -> str:
-    cleaned = _CUE_RE.sub("", text, count=1).strip(" .:," )
+    cleaned = _CUE_RE.sub("", text, count=1).strip(" .:,")
     # Only the cue's own clause — stop at the first sentence boundary.
     cleaned = re.split(r"[.!?]", cleaned, maxsplit=1)[0]
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z-]*", cleaned)]
